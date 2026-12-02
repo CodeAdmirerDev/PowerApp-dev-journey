@@ -30,8 +30,8 @@ Each topic spans **~2 weeks** (10 weekday lessons + 1 Weekend Lab) and includes 
    - **[Topic 5: ALM, Governance & Pro-Code (Weeks 9–10 · Days 41–50 + Lab 5)](./study-material/topic-05-alm-governance-procode/README.md)**
    - **[Topic 6: PL-400 / PL-600 Certification & Capstone Polish (Weeks 11–12 · Days 51–60)](./study-material/topic-06-certifications-and-capstone/README.md)**
 
-### Option 2: Interactive Web Learning Portal (`index.html`)
-Open [`index.html`](./index.html) directly in any modern browser (no build step required) to get:
+### Option 2: Interactive Web Learning Portal ([`portal/`](./portal/README.md))
+Open [`portal/index.html`](./portal/index.html) directly in any modern browser (no build step required)—see the **[Portal User Guide](./portal/README.md)** for full instructions:
 - Sidebar navigation across all 60 days & 5 labs + search & bookmark filtering
 - Per-day **Concept / Practice / Interview** progress checkboxes with overall & per-module progress bars (`localStorage` persisted)
 - Auto-saved **Personal Study Notes**, Dark/Light theme toggle, and JSON Export/Import
