@@ -32,7 +32,19 @@ Each topic spans **~2 weeks** (10 weekdays + 1 Weekend Hands-On Lab) and is writ
    - [Day 19: Power Pages Fundamentals (External Candidate Portal)](./topic-02-model-driven-and-power-pages/day-19.md)
    - [Day 20: Power Pages Security (Table Permissions, Web Roles & External Auth)](./topic-02-model-driven-and-power-pages/day-20.md)
    - [Weekend Lab 2: Build the Onboarding Model-Driven App + External Candidate Portal](./topic-02-model-driven-and-power-pages/weekend-lab-2.md)
-3. **Topic 3: Copilot Studio & AI Agents (Weeks 5–6)** — *Planned*
+3. **[Topic 3: Copilot Studio & AI Agents (Weeks 5–6 · Days 21–30 + Weekend Lab 3)](./topic-03-copilot-studio/README.md)**
+   - [Preparation Guide & 2-Week Schedule](./topic-03-copilot-studio/README.md)
+   - [Day 21: Copilot Studio Architecture (Generative vs. Classic)](./topic-03-copilot-studio/day-21.md)
+   - [Day 22: Knowledge Grounding (SharePoint & Dataverse)](./topic-03-copilot-studio/day-22.md)
+   - [Day 23: Designing Topics (Triggers, Question Nodes, Conditions & Variables)](./topic-03-copilot-studio/day-23.md)
+   - [Day 24: Entities & Slot Filling](./topic-03-copilot-studio/day-24.md)
+   - [Day 25: Generative Answers, System Instructions & Moderation](./topic-03-copilot-studio/day-25.md)
+   - [Day 26: Agent Actions / Tools (Power Automate + Dataverse)](./topic-03-copilot-studio/day-26.md)
+   - [Day 27: Adaptive Cards in Agent Chats](./topic-03-copilot-studio/day-27.md)
+   - [Day 28: Autonomous Agents (Event-Driven Triggers)](./topic-03-copilot-studio/day-28.md)
+   - [Day 29: Authentication & Security (Microsoft Entra ID)](./topic-03-copilot-studio/day-29.md)
+   - [Day 30: Publishing & Analytics (MS Teams Deployment)](./topic-03-copilot-studio/day-30.md)
+   - [Weekend Lab 3: Build & Test the "New Hire Buddy" AI Agent](./topic-03-copilot-studio/weekend-lab-3.md)
 4. **Topic 4: Azure & Custom Integrations (Weeks 7–8)** — *Planned*
 5. **Topic 5: ALM, Governance & Pro-Code (Weeks 9–10)** — *Planned*
 6. **Topic 6: PL-400/PL-600 & Capstone Polish (Weeks 11–12)** — *Planned*
