@@ -71,4 +71,15 @@ Each topic spans **~2 weeks** (10 weekdays + 1 Weekend Hands-On Lab) and is writ
    - [Day 49: PCF (Power Apps Component Framework — TypeScript/React)](./topic-05-alm-governance-procode/day-49.md)
    - [Day 50: SPFx Refresher & Microsoft Graph API](./topic-05-alm-governance-procode/day-50.md)
    - [Weekend Lab 5: Package as Managed Solution & Deploy Dev → Test → Prod](./topic-05-alm-governance-procode/weekend-lab-5.md)
-6. **Topic 6: PL-400/PL-600 & Capstone Polish (Weeks 11–12)** — *Planned*
+6. **[Topic 6: PL-400 / PL-600 Certification & Capstone Polish (Weeks 11–12 · Days 51–60)](./topic-06-certifications-and-capstone/README.md)**
+   - [Preparation Guide & 2-Week Schedule](./topic-06-certifications-and-capstone/README.md)
+   - [Day 51: PL-400 Drill 1 — Dataverse Event Pipeline, Plugins & Client API](./topic-06-certifications-and-capstone/day-51.md)
+   - [Day 52: PL-400 Drill 2 — PCF, Custom Connectors, Azure & Integrations](./topic-06-certifications-and-capstone/day-52.md)
+   - [Day 53: PL-600 Drill 1 — Solution Architect Discovery, Fit-Gap & NFRs](./topic-06-certifications-and-capstone/day-53.md)
+   - [Day 54: PL-600 Drill 2 — Security Modeling, Teams & Data Migration Runbook](./topic-06-certifications-and-capstone/day-54.md)
+   - [Day 55: Full Certification Readiness & Weak-Area Remediation](./topic-06-certifications-and-capstone/day-55.md)
+   - [Day 56: Capstone Architecture Diagram & Portfolio Documentation](./topic-06-certifications-and-capstone/day-56.md)
+   - [Day 57: 5-Minute Executive Demo Script & Dry Run](./topic-06-certifications-and-capstone/day-57.md)
+   - [Day 58: Resume & LinkedIn Rewrite (SharePoint/Canvas → Senior Architect)](./topic-06-certifications-and-capstone/day-58.md)
+   - [Day 59: System Design Interview Practice](./topic-06-certifications-and-capstone/day-59.md)
+   - [Day 60: Final Capstone Review & Launch Months 4–6 Job Switch](./topic-06-certifications-and-capstone/day-60.md)
