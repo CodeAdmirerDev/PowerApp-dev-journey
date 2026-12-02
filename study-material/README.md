@@ -45,6 +45,18 @@ Each topic spans **~2 weeks** (10 weekdays + 1 Weekend Hands-On Lab) and is writ
    - [Day 29: Authentication & Security (Microsoft Entra ID)](./topic-03-copilot-studio/day-29.md)
    - [Day 30: Publishing & Analytics (MS Teams Deployment)](./topic-03-copilot-studio/day-30.md)
    - [Weekend Lab 3: Build & Test the "New Hire Buddy" AI Agent](./topic-03-copilot-studio/weekend-lab-3.md)
-4. **Topic 4: Azure & Custom Integrations (Weeks 7–8)** — *Planned*
+4. **[Topic 4: Azure & Custom Integrations (Weeks 7–8 · Days 31–40 + Weekend Lab 4)](./topic-04-azure-and-integrations/README.md)**
+   - [Preparation Guide & 2-Week Schedule](./topic-04-azure-and-integrations/README.md)
+   - [Day 31: REST API Fundamentals (Methods, Headers, Status Codes)](./topic-04-azure-and-integrations/day-31.md)
+   - [Day 32: JSON & OData Queries (`$select`, `$filter`, `$expand`)](./topic-04-azure-and-integrations/day-32.md)
+   - [Day 33: Resilient Power Automate (`Try / Catch / Finally` Scopes)](./topic-04-azure-and-integrations/day-33.md)
+   - [Day 34: Flow Performance & Throttling (Pagination, Concurrency, Trigger Conditions)](./topic-04-azure-and-integrations/day-34.md)
+   - [Day 35: Custom Connectors (From Scratch & OpenAPI/Swagger)](./topic-04-azure-and-integrations/day-35.md)
+   - [Day 36: Securing Connectors (API Keys, OAuth 2.0, Entra ID)](./topic-04-azure-and-integrations/day-36.md)
+   - [Day 37: Azure Functions Basics (Offloading Heavy Logic)](./topic-04-azure-and-integrations/day-37.md)
+   - [Day 38: Azure Logic Apps vs. Power Automate (Enterprise Trade-Offs)](./topic-04-azure-and-integrations/day-38.md)
+   - [Day 39: Azure Key Vault (Securing API Secrets)](./topic-04-azure-and-integrations/day-39.md)
+   - [Day 40: Event-Driven Patterns (Webhooks & Azure Service Bus)](./topic-04-azure-and-integrations/day-40.md)
+   - [Weekend Lab 4: Azure Function + Custom Connector + Resilient `Try / Catch` Flow](./topic-04-azure-and-integrations/weekend-lab-4.md)
 5. **Topic 5: ALM, Governance & Pro-Code (Weeks 9–10)** — *Planned*
 6. **Topic 6: PL-400/PL-600 & Capstone Polish (Weeks 11–12)** — *Planned*
