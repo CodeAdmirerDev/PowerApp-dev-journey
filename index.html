@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power Platform Senior Architect — 3-Month Upskilling Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="sidebar-toggle" class="icon-btn mobile-only" aria-label="Toggle sidebar">☰</button>
+        <div class="brand">
+          <span class="brand-badge">PL-400 / PL-600</span>
+          <div>
+            <h1>Power Platform Senior Architect</h1>
+            <p class="subtitle">3-Month Upskilling Hub · 60-Day Plan + Capstone</p>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-tabs" aria-label="Portal sections">
+        <button class="tab-btn active" data-tab="curriculum">Curriculum (60 Days)</button>
+        <button class="tab-btn" data-tab="capstone">Capstone Blueprint</button>
+        <button class="tab-btn" data-tab="setup">Setup &amp; Free Licenses</button>
+        <button class="tab-btn" data-tab="jobtracker">Months 4–6 Job Switch</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="overall-progress" title="Overall completion across Concept, Practice, and Interview tasks">
+          <div class="progress-label">
+            <span>Overall</span>
+            <strong id="overall-pct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div id="overall-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+        <button id="export-btn" class="btn-secondary btn-sm" title="Export progress &amp; notes as JSON">Export</button>
+        <label class="btn-secondary btn-sm import-label" title="Import saved progress JSON">
+          Import
+          <input id="import-input" type="file" accept="application/json" hidden />
+        </label>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark/light theme" title="Toggle theme">☀️</button>
+      </div>
+    </header>
+
+    <!-- Main Body -->
+    <div class="workspace">
+      <!-- Sidebar -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-controls">
+          <input id="search-input" type="search" placeholder="Search days, topics, Dataverse..." aria-label="Search curriculum" />
+          <label class="filter-chip">
+            <input id="bookmark-filter" type="checkbox" />
+            <span>★ Bookmarked only</span>
+          </label>
+        </div>
+        <div id="sidebar-nav" class="sidebar-nav"></div>
+      </aside>
+
+      <!-- Content Area -->
+      <main id="main-content" class="main-content">
+        <!-- Populated dynamically by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Data Scripts (classic scripts so file:// and http:// both work seamlessly) -->
+  <script src="data/curriculum-m1.js"></script>
+  <script src="data/curriculum-m2.js"></script>
+  <script src="data/curriculum-m3.js"></script>
+  <script src="data/reference-tabs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
