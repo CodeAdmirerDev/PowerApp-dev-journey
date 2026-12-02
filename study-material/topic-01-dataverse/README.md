@@ -37,15 +37,15 @@ If you have built Canvas Apps on SharePoint Lists, **Dataverse is the single big
 |---|---|---|
 | [Day 1](./day-01.md) | Dataverse vs. SharePoint Lists & Hybrid Architecture | Architecture Decision Matrix + Hybrid Plan |
 | [Day 2](./day-02.md) | Environments, Publishers & Solutions | Custom Publisher (`obh_`) + `EmployeeOnboardingHub` Solution |
-| Day 3 | Tables & Ownership (`User/Team` vs. `Organization`) | `Department`, `New Hire`, `Onboarding Task`, `Equipment Request` tables |
-| Day 4 | Column Data Types, Global Choices & Power Fx Formulas | Typed columns, `obh_onboardingstatus` Choice, `Days Until Start` formula |
-| Day 5 | Table Relationships (`1:N`, `N:1`, `N:N`) & Cascade Behaviors | `Parental` vs. `Referential Restrict Delete` vs. `Configurable` links |
-| Day 6 | Keys, Auto-Number & Indexing | `ONB-{SEQNUM:4}` Auto-Number + `Employee Email` Alternate Key |
-| Day 7 | Business Rules (Server-Side `Entity` vs. Form-Level) | Offboarding date validation & Laptop OS conditional rule |
-| Day 8 | Calculated & Rollup Columns | `Total Tasks` & `Completed Tasks` Rollups on `New Hire` |
-| Day 9 | Security Architecture (Business Units, Roles, `Append`/`Append To`) | `HR Operations` & `IT Provisioning` BUs + Custom Security Roles |
-| Day 10 | Granular Security & Auditing (Column-Level Security) | Auditing enabled + Field Security Profile on `Base Salary` |
-| Weekend Lab 1 | End-to-End Dataverse Schema Build & Verification | Complete, seeded, security-tested Dataverse schema |
+| [Day 3](./day-03.md) | Tables & Ownership Models (`User/Team` vs. `Organization`) | `Department`, `New Hire`, `Onboarding Task`, `Equipment Request` tables |
+| [Day 4](./day-04.md) | Column Data Types, Global Choices & Power Fx Formulas | Typed columns, `obh_onboardingstatus` Choice, `Days Until Start` formula |
+| [Day 5](./day-05.md) | Table Relationships (`1:N`, `N:1`, `N:N`) & Cascade Behaviors | `Parental` vs. `Referential Restrict Delete` vs. `Configurable` links |
+| [Day 6](./day-06.md) | Keys, Auto-Number & Indexing | `ONB-{SEQNUM:4}` Auto-Number + `Employee Email` Alternate Key |
+| [Day 7](./day-07.md) | Business Rules (Server-Side `Entity` vs. Form-Level) | Offboarding date validation & Laptop OS conditional rule |
+| [Day 8](./day-08.md) | Calculated & Rollup Columns | `Total Tasks` & `Completed Tasks` Rollups on `New Hire` |
+| [Day 9](./day-09.md) | Security Architecture (Business Units, Roles, `Append`/`Append To`) | `HR Operations` & `IT Provisioning` BUs + Custom Security Roles |
+| [Day 10](./day-10.md) | Granular Security & Auditing (Column-Level Security) | Auditing enabled + Field Security Profile on `Base Salary` |
+| [Weekend Lab 1](./weekend-lab-1.md) | End-to-End Dataverse Schema Build & Verification | Complete, seeded, security-tested Dataverse schema |
 
 ---
 

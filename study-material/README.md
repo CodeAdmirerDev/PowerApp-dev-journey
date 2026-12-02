@@ -19,7 +19,19 @@ Each topic spans **~2 weeks** (10 weekdays + 1 Weekend Hands-On Lab) and is writ
    - [Day 9: Security Architecture (Business Units, Roles, Append/Append To)](./topic-01-dataverse/day-09.md)
    - [Day 10: Granular Security & Auditing](./topic-01-dataverse/day-10.md)
    - [Weekend Lab 1: Build the Employee Onboarding Hub Dataverse Schema](./topic-01-dataverse/weekend-lab-1.md)
-2. **Topic 2: Model-Driven Apps & Power Pages (Weeks 3–4)** — *Coming next*
+2. **[Topic 2: Model-Driven Apps & Power Pages (Weeks 3–4 · Days 11–20 + Weekend Lab 2)](./topic-02-model-driven-and-power-pages/README.md)**
+   - [Preparation Guide & 2-Week Schedule](./topic-02-model-driven-and-power-pages/README.md)
+   - [Day 11: Model-Driven App Architecture & Site Map Navigation](./topic-02-model-driven-and-power-pages/day-11.md)
+   - [Day 12: Forms (Main, Quick Create, Quick View, Card)](./topic-02-model-driven-and-power-pages/day-12.md)
+   - [Day 13: Views (System, Public, Associated, Lookup & Custom Filters)](./topic-02-model-driven-and-power-pages/day-13.md)
+   - [Day 14: Charts & Interactive Dashboards](./topic-02-model-driven-and-power-pages/day-14.md)
+   - [Day 15: Business Process Flows (BPF) & Branching](./topic-02-model-driven-and-power-pages/day-15.md)
+   - [Day 16: Modern Commanding with Power Fx](./topic-02-model-driven-and-power-pages/day-16.md)
+   - [Day 17: Custom Pages (Canvas UI Inside Model-Driven Apps)](./topic-02-model-driven-and-power-pages/day-17.md)
+   - [Day 18: Client-Side Scripting Basics (`executionContext`, `OnLoad`, `OnSave`)](./topic-02-model-driven-and-power-pages/day-18.md)
+   - [Day 19: Power Pages Fundamentals (External Candidate Portal)](./topic-02-model-driven-and-power-pages/day-19.md)
+   - [Day 20: Power Pages Security (Table Permissions, Web Roles & External Auth)](./topic-02-model-driven-and-power-pages/day-20.md)
+   - [Weekend Lab 2: Build the Onboarding Model-Driven App + External Candidate Portal](./topic-02-model-driven-and-power-pages/weekend-lab-2.md)
 3. **Topic 3: Copilot Studio & AI Agents (Weeks 5–6)** — *Planned*
 4. **Topic 4: Azure & Custom Integrations (Weeks 7–8)** — *Planned*
 5. **Topic 5: ALM, Governance & Pro-Code (Weeks 9–10)** — *Planned*
