@@ -58,5 +58,17 @@ Each topic spans **~2 weeks** (10 weekdays + 1 Weekend Hands-On Lab) and is writ
    - [Day 39: Azure Key Vault (Securing API Secrets)](./topic-04-azure-and-integrations/day-39.md)
    - [Day 40: Event-Driven Patterns (Webhooks & Azure Service Bus)](./topic-04-azure-and-integrations/day-40.md)
    - [Weekend Lab 4: Azure Function + Custom Connector + Resilient `Try / Catch` Flow](./topic-04-azure-and-integrations/weekend-lab-4.md)
-5. **Topic 5: ALM, Governance & Pro-Code (Weeks 9–10)** — *Planned*
+5. **[Topic 5: ALM, Governance & Pro-Code (Weeks 9–10 · Days 41–50 + Weekend Lab 5)](./topic-05-alm-governance-procode/README.md)**
+   - [Preparation Guide & 2-Week Schedule](./topic-05-alm-governance-procode/README.md)
+   - [Day 41: Solution Architecture (Managed vs. Unmanaged & Solution Layers)](./topic-05-alm-governance-procode/day-41.md)
+   - [Day 42: Environment Variables & Connection References](./topic-05-alm-governance-procode/day-42.md)
+   - [Day 43: Power Platform Pipelines (Automated Dev → Test → Prod)](./topic-05-alm-governance-procode/day-43.md)
+   - [Day 44: CI/CD with GitHub Actions & Azure DevOps](./topic-05-alm-governance-procode/day-44.md)
+   - [Day 45: Environment Strategy (Default, Developer, Sandbox, Production)](./topic-05-alm-governance-procode/day-45.md)
+   - [Day 46: DLP Policies (Data Loss Prevention & Endpoint Filtering)](./topic-05-alm-governance-procode/day-46.md)
+   - [Day 47: CoE (Center of Excellence) Starter Kit](./topic-05-alm-governance-procode/day-47.md)
+   - [Day 48: Power Platform CLI (`pac CLI`)](./topic-05-alm-governance-procode/day-48.md)
+   - [Day 49: PCF (Power Apps Component Framework — TypeScript/React)](./topic-05-alm-governance-procode/day-49.md)
+   - [Day 50: SPFx Refresher & Microsoft Graph API](./topic-05-alm-governance-procode/day-50.md)
+   - [Weekend Lab 5: Package as Managed Solution & Deploy Dev → Test → Prod](./topic-05-alm-governance-procode/weekend-lab-5.md)
 6. **Topic 6: PL-400/PL-600 & Capstone Polish (Weeks 11–12)** — *Planned*
